@@ -12,7 +12,7 @@
 // ---------------------------------------------------------------------------
 export const BRAND = {
 	name: 'DataCodec',
-	version: 'STUDIO V2.4',
+	version: 'V1.0',
 	/** Short blurb used in the footer. */
 	description: 'Built half-asleep with Svelte and modern web tech.'
 };
